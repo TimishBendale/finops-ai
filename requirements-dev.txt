@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.8
+pypdf==7.4.2
+playwright==1.66.1

@@ -1,0 +1,37 @@
+# FinOps AI - runtime dependencies (Python 3.11 - 3.13, 64-bit)
+# --- Backend ---
+fastapi==0.168.4
+uvicorn==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+email-validator==2.4.0
+python-multipart==0.0.37
+python-dotenv==1.2.4
+httpx==0.29.0
+
+# --- Database ---
+SQLAlchemy==2.1.10
+alembic==1.20.1
+pyodbc==5.5.0
+
+# --- Security ---
+PyJWT==2.15.1
+bcrypt==5.1.0
+
+# --- Frontend ---
+streamlit==1.69.0
+plotly==7.3.0
+pandas==3.1.2
+numpy==2.4.6
+
+# --- AI / agents ---
+langgraph==1.3.6
+langchain-core==1.9.6
+langchain-google-genai==4.6.1
+langchain-openai==1.8.11
+
+# --- Reporting ---
+reportlab==5.2.0
+# shapes Hindi text in PDFs
+uharfbuzz==0.57.0
+openpyxl==3.1.5

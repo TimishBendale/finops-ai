@@ -1,0 +1,47 @@
+:root {
+  --navy: #14213d; --blue: #1f4e9e; --muted: #5a6478; --line: #e1e6f0;
+  --good: #0b7a4b; --bad: #b42318;
+}
+.block-container { padding-top: 3.6rem; padding-bottom: 3rem; max-width: 1360px; }
+h1, h2, h3 { color: var(--navy); letter-spacing: -0.01em; }
+h1 { font-size: 1.75rem !important; }
+
+/* Sidebar */
+section[data-testid="stSidebar"] { background: var(--navy); }
+section[data-testid="stSidebar"] * { color: #e8edf7; }
+section[data-testid="stSidebar"] a:hover { background: rgba(255,255,255,.09); }
+section[data-testid="stSidebar"] a[aria-current="page"] { background: rgba(255,255,255,.16); }
+.brand-sub { font-size: .78rem; opacity: .75; margin-bottom: .6rem; }
+.side-user { font-size: .85rem; line-height: 1.45; border-top: 1px solid rgba(255,255,255,.18); padding-top: .7rem; }
+.side-user small { opacity: .75; }
+
+/* KPI cards */
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: .9rem; margin: .4rem 0 1.2rem; }
+.kpi { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem;
+  box-shadow: 0 1px 2px rgba(20,33,61,.05); }
+.kpi .label { color: var(--muted); font-size: .82rem; font-weight: 600; }
+.kpi .value { color: var(--navy); font-size: 1.55rem; font-weight: 700; margin: .15rem 0; white-space: nowrap; }
+.kpi .note { color: var(--muted); font-size: .78rem; min-height: 1.1rem; }
+.kpi.good .value, .kpi .up { color: var(--good); }
+.kpi.bad .value, .kpi .down { color: var(--bad); }
+
+/* Page header and badges */
+.page-sub { color: var(--muted); margin: -.7rem 0 1rem; }
+.badge { display: inline-block; border-radius: 999px; padding: .12rem .65rem; font-size: .78rem; font-weight: 600; }
+.badge.green { background: #dcf5e8; color: #0b6b42; } .badge.red { background: #fde4e1; color: #a11c12; }
+.badge.amber { background: #fdf0d3; color: #7d5200; } .badge.blue { background: #e0eafb; color: #1b4488; }
+.badge.gray { background: #e9ecf2; color: #465065; }
+
+[class*="st-key-card-"] { background: #fff; border-color: var(--line); border-radius: 14px; }
+
+.empty { text-align: center; color: var(--muted); padding: 2.4rem 1rem; background: #fff;
+  border: 1px dashed #cbd3e2; border-radius: 14px; }
+.empty b { display: block; color: var(--navy); margin-bottom: .25rem; }
+
+.login-hero { background: linear-gradient(135deg, #14213d, #1f4e9e); color: #fff; border-radius: 18px; padding: 2.4rem 2.2rem; min-height: 420px; }
+.login-hero h1 { color: #fff; font-size: 2.1rem !important; }
+.login-hero ul { padding-left: 1.2rem; margin-left: 0; }
+.login-hero li { margin: .45rem 0; }
+
+/* Room for the toolbar that Streamlit floats above a table, so it never covers the buttons there. */
+[data-testid="stElementContainer"]:has([data-testid="stDataFrame"]) { margin-top: 1.8rem; }

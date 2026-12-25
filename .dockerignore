@@ -1,0 +1,27 @@
+# Secrets and local data must never enter an image
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+data/
+*.db
+*.db-*
+*.log
+logs/
+
+.git/
+.github/
+.vscode/
+.idea/
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+tests/
+docs/

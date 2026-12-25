@@ -1,0 +1,49 @@
+# Secrets and personal configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Databases and generated data
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.bak
+exports/
+reports_output/
+
+# Logs
+logs/
+*.log
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

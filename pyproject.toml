@@ -1,0 +1,39 @@
+[project]
+name = "finops-ai"
+version = "1.0.0"
+description = "FinOps AI - Agentic Financial Operations Platform"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".venv", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "C4", "SIM", "RUF", "S", "N"]
+ignore = [
+    "RUF001", "RUF002", "RUF003", # typographic dashes are intentional in UI text
+    "B008",                       # FastAPI's Depends() in defaults
+    "N805",                       # SQLAlchemy declared_attr uses cls
+    "N817", "N818",               # short local aliases; domain errors read better without a suffix
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["backend", "frontend", "scripts", "tests"]
+known-third-party = ["alembic"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S311", "E402", "RUF012"]
+"scripts/**" = ["E402", "E501", "S311"]
+"alembic/versions/**" = ["E501"]
+"backend/app/agents/demo_mode.py" = ["E501"] # regular expressions
+"frontend/**" = ["E402", "E501"] # long literals in declarative UI code
+"run.py" = ["E402"]
+
+[tool.coverage.run]
+source = ["backend"]
+branch = false
+
+[tool.coverage.report]
+skip_covered = false
